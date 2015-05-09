@@ -1,0 +1,1 @@
+[הסיפורים](https://github.com/hierophantom/mythos/wiki/the-stories)
