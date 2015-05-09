@@ -1,1 +1,1 @@
-Welcome to the mythos wiki!
+האיזור לדוקומנטציה של הסיפורים
